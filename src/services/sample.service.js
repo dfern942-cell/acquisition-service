@@ -1,11 +1,13 @@
+// =====================================================================
+// sample.service.js -> persistencia de las muestras en MongoDB
+// =====================================================================
 const Sample = require('../models/sample.model');
 
 async function saveSample(sampleData) {
-
-    // TODO 1: Almacenar la muestra en MongoDB.
+    // 1. Almacenar la muestra en MongoDB (Mongoose valida el esquema)
     const sample = await Sample.create(sampleData);
 
-    // TODO 2: Devolver el documento almacenado.
+    // 2. Devolver el documento almacenado (incluye _id y createdAt)
     return sample;
 }
 

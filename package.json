@@ -1,7 +1,7 @@
 {
   "name": "acquisition-service",
   "version": "1.0.0",
-  "description": "",
+  "description": "Microservicio de adquisición: obtiene datos de KUNNA, genera 7 features y las guarda en MongoDB",
   "homepage": "https://github.com/irenfonseca/acquisition-service#readme",
   "bugs": {
     "url": "https://github.com/irenfonseca/acquisition-service/issues"
@@ -11,11 +11,13 @@
     "url": "git+https://github.com/irenfonseca/acquisition-service.git"
   },
   "type": "commonjs",
-  "main": "server",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --use-system-ca server.js"
   },
   "dependencies": {
-    "express": "^5.3.0"
+    "express": "^5.3.0",
+    "dotenv": "^16.4.5",
+    "mongoose": "^8.9.5"
   }
 }
